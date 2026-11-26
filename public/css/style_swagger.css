@@ -1,0 +1,8 @@
+.swagger-ui .topbar-wrapper .link a span.swagger-ui-icon {
+    background-image: url('https://uees.edu.ec/wp-content/uploads/2021/03/logo-pie-de-pagina.png');
+    background-size: cover;
+    width: 30px; /* Ancho deseado para la imagen */
+    height: 30px; /* Alto deseado para la imagen */
+    display: inline-block;
+    vertical-align: middle;
+  }

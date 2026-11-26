@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proximamente</title>
+    <style>
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+      .message {
+        text-align: center;
+        font-size: 24px;
+        margin-top: -140px;
+        font-family: Arial, sans-serif;
+      }
+      .lottie {
+        width: 900px;
+        height: 100vh;
+        margin-top: -120px;
+      }
+      @media screen and (max-width: 767px) {
+        .lottie {
+            width: 480px;
+            margin-top: -250px;
+        }
+
+        .message{
+            margin-top: -250px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+        <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script> 
+        <lottie-player class="lottie" src="https://lottie.host/db863621-a99b-4624-bb54-ebe7a357cc29/i3WIJgshOU.json" background="transparent" speed="1" loop autoplay></lottie-player>
+      <div class="message">Error <strong>404</strong> - Página no encontrada</div>
+    </div>
+  </body>
+</html>

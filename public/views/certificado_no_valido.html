@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificado Valido</title>
+    <style>
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+      .message {
+        text-align: center;
+        font-size: 20px;
+        font-family: sans-serif;
+        margin-bottom: 15px;
+      }
+      .cont__btn {
+        border-radius: 10%;
+        padding: 10px;
+        border: none;
+      }
+
+      .bt_redirect {
+        border-radius: 10px;
+        padding: 10px;
+        color: white;
+        font-family: sans-serif;
+        font-size: 14px;
+        background-color: #791632;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <div class="container">
+      <lottie-player
+        src="https://lottie.host/e2d86b1d-1296-45b5-9117-a71dc8b88103/zlWHXPiCMd.json"
+        background="transparent"
+        speed="1"
+        style="width: 300px; height: 300px"
+        loop
+        autoplay
+      ></lottie-player>
+      <div class="message">
+        Certificado emitido por<br><strong>Universidad Espiritu Santo</strong><br><br><strong>A Nombre de:<br></strong><span id="nombres"></span><br><br><strong>Estado: </strong>Caducado<br><br /><strong>Fecha de Emision: </strong><span id="f_emision"></span><br /><strong>Fecha de caducidad: </strong><span id="f_caducidad"></span><br /><br />
+      </div>
+      <!--<a
+        class="cont__btn"
+        href="https://portal.uees.edu.ec/ords/r/ctsi/portal-de-servicio/login"
+        target="_blank"
+      >
+        <button class="bt_redirect">Ir al portal de servicio</button>
+      </a>-->
+    </div>
+  </body>
+</html>

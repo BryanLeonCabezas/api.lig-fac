@@ -1,0 +1,8 @@
+dist
+exports
+previews_certificados
+assets
+assets_certs
+node_modules
+config
+.env

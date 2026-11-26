@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificado Valido</title>
+    <style>
+        .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+      .message {
+        text-align: center;
+        font-size: 20px;
+        font-family: sans-serif;
+        margin-bottom: 15px;
+      }
+    </style>
+</head>
+<body>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script> 
+    <div class="container">
+    <lottie-player src="https://lottie.host/48ac9a82-5c7b-49e1-a6ac-0436f9ccf0e9/dICXqCJOJG.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
+    <div class="message">
+        Certificado emitido por<br><strong>Universidad Espiritu Santo</strong><br><br><strong>A Nombre de:<br></strong><span id="nombres"></span><br><br><strong>Fecha de Emision: </strong><span id="f_emision"></span><br><strong>Fecha de caducidad: </strong><span id="f_caducidad"></span>
+      </div>
+    </div>
+</body>
+</html>
