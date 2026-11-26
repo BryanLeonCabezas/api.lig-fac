@@ -1,6 +1,6 @@
 ## Install
 * Clone repo
-> git clone https://github.com/kcarvajal22/APIs-UEES.git
+> (https://github.com/BryanLeonCabezas/api.lig-fac.git)
 
 * Then install dependencies
 ```
